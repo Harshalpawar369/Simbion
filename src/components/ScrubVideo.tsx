@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 
-const VIDEO_URL = '/assets/aistudio/gemini_generated_video_86ea6675_135ae70e.mp4';
+const VIDEO_URL = '/assets/aistudio/gemini_generated_video_86ea6675_135ae70e (online-video-cutter.com).mp4';
 const SENSITIVITY = 0.8;
 
 export function ScrubVideo() {
